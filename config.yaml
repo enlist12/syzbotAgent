@@ -1,0 +1,3 @@
+http_proxy: "socks5://113.54.252.141:7890"
+https_proxy: "socks5://113.54.252.141:7890"
+chrome_path: "/home/pzz/.cache/selenium/chrome/linux64/142.0.7444.162/chrome"
