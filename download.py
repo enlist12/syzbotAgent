@@ -253,8 +253,15 @@ class SyzbotAgent:
             'Signed-off-by:',
             'Reviewed-by:',
             'Tested-by:',
-            'Link:'
+            'Link:',
+            'cc:',
+            'Suggested-by:',
+            'Acked-by:',
+            'Message-Id:',
+            'Reported-and-tested-by:',
+            'Debugged-by:'
         ]
+        
         for line in msg.splitlines():
             if any(line.strip().startswith(unwanted) for unwanted in unwanted_lines):
                 msg = msg.replace(line + '\n', '')
